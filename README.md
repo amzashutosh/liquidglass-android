@@ -4,6 +4,7 @@ An Android SDK that brings the iPhone-style "liquid glass" look to Jetpack Compo
 
 - **Version:** 1.0.0
 - **Coordinates:** `io.liquidglass:liquidglass:1.0.0`
+- **Licence:** [Apache License 2.0](LICENSE)
 - **Status:** release candidate. It is verified on an Android 17 (API 37) emulator only. Read [Release readiness](#release-readiness) before shipping it in a production app.
 
 ![SDK output next to the reference video](docs/uat/evidence/r3_compare.png)
@@ -26,6 +27,7 @@ An Android SDK that brings the iPhone-style "liquid glass" look to Jetpack Compo
 14. [Sample app](#sample-app)
 15. [Release readiness](#release-readiness)
 16. [Project documents](#project-documents)
+17. [Licence](#licence)
 
 ## What you get
 
@@ -631,7 +633,6 @@ Optional launch extras:
 
 - `LiquidGlassToggle` has no drag gesture.
 - The lens optics are tuned for light backgrounds. Check dark themes and adjust the styles.
-- The SDK has no licence file. Add one before distributing it outside your organisation.
 - The SDK is not published to a remote Maven repository.
 
 ## Project documents
@@ -645,3 +646,7 @@ Optional launch extras:
 | [docs/qa/QA_REPORT_R1.md](docs/qa/QA_REPORT_R1.md), [docs/qa/QA_REPORT_R2.md](docs/qa/QA_REPORT_R2.md) | Test results and defects for both QA rounds. |
 | [docs/dev/DEV_FIX_LOG_R1.md](docs/dev/DEV_FIX_LOG_R1.md) | What was fixed after QA round 1 and how. |
 | [docs/uat/UAT_REPORT.md](docs/uat/UAT_REPORT.md) | Final acceptance report. |
+
+## Licence
+
+LiquidGlass is released under the [Apache License 2.0](LICENSE). You may use, modify and distribute it, including in commercial apps, as long as you keep the licence and copyright notices. It comes with no warranty.

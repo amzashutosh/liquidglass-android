@@ -42,6 +42,17 @@ afterEvaluate {
                 groupId = "io.liquidglass"
                 artifactId = "liquidglass"
                 version = "1.0.0"
+                pom {
+                    name.set("LiquidGlass")
+                    description.set("Liquid glass UI for Jetpack Compose.")
+                    url.set("https://github.com/amzashutosh/liquidglass-android")
+                    licenses {
+                        license {
+                            name.set("The Apache License, Version 2.0")
+                            url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
+                        }
+                    }
+                }
             }
         }
     }
